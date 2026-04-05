@@ -1,0 +1,12 @@
+{
+  "sensitivity": 20.0,
+  "min_event_interval": 5.0,
+  "max_event_interval": 15.0,
+  "sound_enabled": true,
+  "random_events_enabled": true,
+  "mask_overlay": false,
+  "alert_cooldown": 3.0,
+  "contour_area_threshold": 500,
+  "zone_fill_threshold": 0.05,
+  "selected_sound": ""
+}
